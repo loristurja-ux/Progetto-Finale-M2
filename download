@@ -1,0 +1,10 @@
+data_local/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+spark-warehouse/
+artifacts/
+derby.log
+metastore_db/
